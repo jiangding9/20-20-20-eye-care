@@ -1,0 +1,13 @@
+# Local Chrome profiles used for screenshots and testing
+.chrome-shot-profile/
+.chrome-test-profile/
+
+# Packaged releases and browser extension signing files
+*.zip
+*.crx
+*.pem
+*.key
+
+# OS metadata
+.DS_Store
+Thumbs.db

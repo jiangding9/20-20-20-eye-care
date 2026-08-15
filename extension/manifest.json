@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "20-20-20 护眼助手",
+  "version": "1.0.0",
+  "description": "每用眼20分钟，提醒看向6米外20秒；离开电脑时自动暂停计时。",
+  "minimum_chrome_version": "120",
+  "permissions": [
+    "alarms",
+    "idle",
+    "notifications",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "20-20-20 护眼助手",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

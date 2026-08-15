@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>眺望远处 20 秒</title>
+    <link rel="stylesheet" href="reminder.css">
+  </head>
+  <body>
+    <main>
+      <div class="sky" aria-hidden="true">
+        <span class="sun"></span>
+        <span class="mountain far"></span>
+        <span class="mountain near"></span>
+      </div>
+
+      <p class="kicker">20-20-20 休息时间</p>
+      <h1 id="headline">把视线移向 6 米外</h1>
+      <p id="guidance" class="guidance">放松肩膀，自然眨眼，让眼睛短暂离开屏幕。</p>
+
+      <div id="countdown" class="countdown" aria-live="polite">20</div>
+      <p id="unit" class="unit">秒</p>
+
+      <div class="progress-track" aria-hidden="true">
+        <span id="progressBar"></span>
+      </div>
+
+      <button id="finishButton" type="button" hidden>完成，回到工作</button>
+      <p class="tip">小提示：望向窗外、走廊尽头或房间最远处。</p>
+    </main>
+    <script src="reminder.js"></script>
+  </body>
+</html>

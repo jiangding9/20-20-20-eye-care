@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20-20-20 护眼助手</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <img src="icons/icon48.png" alt="" width="36" height="36">
+          <div>
+            <h1>护眼助手</h1>
+            <p>20 · 6米 · 20秒</p>
+          </div>
+        </div>
+        <label class="switch" aria-label="启用护眼助手">
+          <input id="enabled" type="checkbox">
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <section class="timer-card" aria-live="polite">
+        <div id="progressRing" class="progress-ring">
+          <div class="progress-inner">
+            <span id="eyebrow" class="eyebrow">距离下次休息</span>
+            <strong id="timeValue">20:00</strong>
+            <span id="statusText">正在累计用眼时间</span>
+          </div>
+        </div>
+        <button id="primaryAction" class="primary-button" type="button">现在休息 20 秒</button>
+        <button id="resetCycle" class="text-button" type="button">重新开始本轮计时</button>
+      </section>
+
+      <section class="rule-card">
+        <span class="rule-number">20</span>
+        <span class="rule-label">分钟用眼</span>
+        <span class="rule-arrow">→</span>
+        <span class="rule-number">6m</span>
+        <span class="rule-label">眺望远处</span>
+        <span class="rule-arrow">→</span>
+        <span class="rule-number">20</span>
+        <span class="rule-label">秒钟休息</span>
+      </section>
+
+      <details class="settings">
+        <summary>提醒设置</summary>
+        <div class="settings-body">
+          <label class="field-row">
+            <span>
+              <b>用眼间隔</b>
+              <small>建议保持 20 分钟</small>
+            </span>
+            <span class="number-field">
+              <input id="workMinutes" type="number" min="1" max="120" step="1">
+              <em>分钟</em>
+            </span>
+          </label>
+
+          <label class="field-row">
+            <span>
+              <b>强提醒</b>
+              <small>到点后自动打开休息页</small>
+            </span>
+            <span class="switch small-switch">
+              <input id="strongReminder" type="checkbox">
+              <span class="slider"></span>
+            </span>
+          </label>
+        </div>
+      </details>
+
+      <footer>
+        离开电脑约 1 分钟后自动暂停计时<br>
+        <span>所有设置仅保存在本机，不读取网页内容</span>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+:root {
+  color-scheme: light;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  color: #163d35;
+  background: #ecf8f3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 420px;
+  min-height: 540px;
+  margin: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 75% 15%, rgba(255, 214, 102, 0.25), transparent 22%),
+    linear-gradient(180deg, #edf9f5, #dff1ea);
+}
+
+main {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  min-height: 540px;
+  padding: 32px 42px 24px;
+  text-align: center;
+}
+
+.sky {
+  position: relative;
+  width: 100%;
+  height: 108px;
+  margin-bottom: 14px;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #bde8e2 0%, #e8f6ef 100%);
+  overflow: hidden;
+}
+
+.sun {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  top: 18px;
+  right: 54px;
+  border-radius: 50%;
+  background: #ffd879;
+  box-shadow: 0 0 0 9px rgba(255, 216, 121, 0.2);
+}
+
+.mountain {
+  position: absolute;
+  left: 0;
+  bottom: -34px;
+  width: 260px;
+  height: 116px;
+  border-radius: 30% 68% 0 0;
+  background: #6ebfa4;
+  transform: rotate(8deg);
+}
+
+.mountain.far {
+  left: 125px;
+  bottom: -42px;
+  background: #9bd3bf;
+  transform: rotate(-9deg);
+}
+
+.mountain.near::after {
+  position: absolute;
+  width: 15px;
+  height: 30px;
+  right: 52px;
+  top: 29px;
+  border-radius: 50% 50% 20% 20%;
+  background: #2c8d6d;
+  box-shadow: 30px 15px 0 #2c8d6d, 58px -2px 0 #2c8d6d;
+  content: "";
+}
+
+.kicker {
+  margin: 0;
+  color: #16815e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1 {
+  margin: 8px 0 7px;
+  color: #113d31;
+  font-size: 26px;
+  line-height: 1.35;
+}
+
+.guidance {
+  max-width: 320px;
+  margin: 0;
+  color: #648078;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.countdown {
+  margin-top: 17px;
+  color: #17976e;
+  font-family: Arial, sans-serif;
+  font-size: 82px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 7px 18px rgba(26, 145, 103, 0.14);
+}
+
+.unit {
+  margin: 3px 0 13px;
+  color: #6d827b;
+  font-size: 12px;
+}
+
+.progress-track {
+  width: 260px;
+  height: 7px;
+  border-radius: 99px;
+  background: rgba(23, 151, 110, 0.15);
+  overflow: hidden;
+}
+
+.progress-track span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #46c89b, #168b65);
+  transition: width 250ms linear;
+}
+
+button {
+  margin-top: 18px;
+  padding: 11px 24px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  background: #188b66;
+  box-shadow: 0 7px 16px rgba(24, 139, 102, 0.2);
+  cursor: pointer;
+  font: 700 13px inherit;
+}
+
+.tip {
+  margin: auto 0 0;
+  color: #789089;
+  font-size: 10px;
+}
+
+body.complete .countdown {
+  color: #16815e;
+  font-size: 60px;
+}
